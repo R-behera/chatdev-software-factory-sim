@@ -1,0 +1,86 @@
+{
+  "upstream": {
+    "owner": "OpenBMB",
+    "repo": "ChatDev",
+    "source_url": "https://github.com/OpenBMB/ChatDev",
+    "local_path": "/Users/Rb/Documents/LLM based projects /sources/OpenBMB__ChatDev",
+    "branch": "main",
+    "default_branch": "main",
+    "commit": "68fdac8a0558c9241124f0935c15eaf149736acf",
+    "fork_requested": false,
+    "fork_result": ""
+  },
+  "audit": {
+    "file_count": 611,
+    "text_file_count": 319,
+    "top_suffixes": [
+      [
+        ".py",
+        190
+      ],
+      [
+        ".png",
+        186
+      ],
+      [
+        ".ttf",
+        56
+      ],
+      [
+        ".md",
+        53
+      ],
+      [
+        ".yaml",
+        47
+      ],
+      [
+        ".gif",
+        18
+      ],
+      [
+        ".vue",
+        18
+      ],
+      [
+        ".js",
+        12
+      ]
+    ],
+    "style_counts": {
+      "other": 349,
+      "PascalCase": 31,
+      "snake_case": 211,
+      "hidden": 7,
+      "kebab-case": 6,
+      "camelCase": 7
+    },
+    "token_hits": {
+      "TODO": [
+        "yaml_instance/reflexion_product.yaml",
+        "yaml_instance/react.yaml"
+      ]
+    },
+    "findings": [
+      "Mixed filename conventions detected: PascalCase, camelCase, kebab-case, snake_case.",
+      "Open maintenance markers detected: TODO in 2 file(s).",
+      "Large files that may benefit from decomposition: frontend/package-lock.json (3017 lines), runtime/node/executor/agent_executor.py (1336 lines), functions/function_calling/file.py (1100 lines)."
+    ],
+    "strengths": [
+      "Repository has a top-level README.",
+      "Repository exposes a dedicated docs surface.",
+      "Repository appears to include a test surface.",
+      "Repository has GitHub Actions or another CI entry point.",
+      "Repository includes container packaging signals."
+    ],
+    "largest_files": [
+      "frontend/package-lock.json (3017 lines)",
+      "runtime/node/executor/agent_executor.py (1336 lines)",
+      "functions/function_calling/file.py (1100 lines)"
+    ],
+    "has_tests": true,
+    "has_docs": true,
+    "has_ci": true,
+    "has_docker": true
+  }
+}

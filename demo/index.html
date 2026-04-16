@@ -1,0 +1,95 @@
+
+        <!doctype html>
+        <html lang="en">
+        <head>
+          <meta charset="utf-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1">
+          <title>ChatDev Software Factory Sim</title>
+          <link rel="stylesheet" href="./styles.css">
+        </head>
+        <body class="surface-paper">
+          <div class="page layout-horizon eyebrow-solid headline-compact modules-2 hero-align-left">
+            <section class="hero">
+              <div class="panel hero-copy">
+                <span class="eyebrow" data-health>Workflow Copilot</span>
+                <h1 id="project-title">ChatDev Software Factory Sim</h1>
+                <p id="project-summary" class="lead">Turn collaborative coding agents into a simulation dashboard with role traces, handoffs, and engineering review checkpoints.</p>
+                <ul id="project-tags" class="tag-list">
+                  <li>chatdev</li><li>agents</li><li>software-engineering</li><li>llm</li>
+                </ul>
+              </div>
+              <div class="panel hero-side">
+                <div class="metric-grid">
+                  <article class='card'><span>Resolution Rate</span><strong>72%</strong><em>+5.8%</em></article>
+<article class='card'><span>Answer Quality</span><strong>87%</strong><em>+2.2%</em></article>
+<article class='card'><span>Ops Time Saved</span><strong>12h</strong><em>+3h</em></article>
+                </div>
+                <div class="mini-grid">
+                  <article class='mini-card'><span>Project Type</span><strong>LLM</strong></article><article class='mini-card'><span>Domain</span><strong>Software Agents</strong></article><article class='mini-card'><span>Application</span><strong>Workflow Copilot</strong></article><article class='mini-card'><span>Deployment</span><strong>Docker + CI</strong></article>
+                </div>
+              </div>
+            </section>
+            <section class="app-grid">
+              <article class="panel module js-module span-normal">
+          <div class="module-header">
+            <span>Workflow 01</span>
+            <h2>Routing Simulator</h2>
+            <p>Preview how a request gets prioritized or routed through the workflow.</p>
+          </div>
+          <textarea class="js-input">{
+  &quot;features&quot;: {
+    &quot;query&quot;: &quot;Summarize the highest priority risk and recommended next step.&quot;,
+    &quot;audience&quot;: &quot;ops&quot;
+  }
+}</textarea>
+          <div class="button-row">
+            <button class="js-run" data-endpoint="/score" data-input-mode="json">Simulate Route</button>
+          </div>
+          <pre class="js-output">Routing score and top signals will appear here.</pre>
+        </article>
+<article class="panel module js-module span-wide">
+          <div class="module-header">
+            <span>Workflow 02</span>
+            <h2>Operator Brief</h2>
+            <p>Generate a concise recommended action set for the current workflow state.</p>
+          </div>
+          <textarea class="js-input">{
+  &quot;prompt&quot;: &quot;Recommend the next best action for ChatDev Software Factory Sim.&quot;,
+  &quot;features&quot;: {
+    &quot;query&quot;: &quot;Summarize the highest priority risk and recommended next step.&quot;,
+    &quot;audience&quot;: &quot;ops&quot;
+  },
+  &quot;metrics&quot;: {
+    &quot;acquisition&quot;: 59.1,
+    &quot;activation&quot;: 53.5,
+    &quot;retention&quot;: 63.2,
+    &quot;revenue&quot;: 108.7
+  }
+}</textarea>
+          <div class="button-row">
+            <button class="js-run" data-endpoint="/recommend" data-input-mode="json">Generate Brief</button>
+          </div>
+          <pre class="js-output">Operator brief and recommended actions will appear here.</pre>
+        </article>
+<article class="panel module js-module span-normal">
+  <div class="module-header">
+    <span>Workflow 03</span>
+    <h2>Grounded Prompt</h2>
+    <p>Ask a targeted question and inspect the support context behind the answer.</p>
+  </div>
+  <textarea class="js-input module-input-text">What is the top priority recommendation for ChatDev Software Factory Sim?</textarea>
+  <div class="button-row">
+    <button class="js-run" data-endpoint="/query" data-input-mode="text">Run Prompt</button>
+  </div>
+  <pre class="js-output">Grounded answer and context excerpts will appear here.</pre>
+</article>
+            </section>
+            <footer class="footer">
+              <span>Software Agents • LLM • Workflow Copilot</span>
+              <span>chatdev-software-factory-sim</span>
+            </footer>
+          </div>
+          <script id="bootstrap-data" type="application/json">{"project": {"slug": "chatdev-software-factory-sim", "title": "ChatDev Software Factory Sim", "project_type": "llm", "domain": "Software Agents", "summary": "Turn collaborative coding agents into a simulation dashboard with role traces, handoffs, and engineering review checkpoints.", "tags": ["chatdev", "agents", "software-engineering", "llm"]}, "app_archetype": "copilot", "ui_profile": {"layout": "horizon", "surface": "paper", "font_stack": "\"Plus Jakarta Sans\", \"Segoe UI\", sans-serif", "radius": 24, "shadow": 50, "eyebrow_style": "solid", "module_columns": 2, "hero_align": "left", "headline_mode": "compact"}, "app_modules": [{"label": "Workflow 01", "title": "Routing Simulator", "description": "Preview how a request gets prioritized or routed through the workflow.", "endpoint": "/score", "input_mode": "json", "cta": "Simulate Route", "prefill": "{\n  \"features\": {\n    \"query\": \"Summarize the highest priority risk and recommended next step.\",\n    \"audience\": \"ops\"\n  }\n}", "hint": "Routing score and top signals will appear here.", "span": "normal"}, {"label": "Workflow 02", "title": "Operator Brief", "description": "Generate a concise recommended action set for the current workflow state.", "endpoint": "/recommend", "input_mode": "json", "cta": "Generate Brief", "prefill": "{\n  \"prompt\": \"Recommend the next best action for ChatDev Software Factory Sim.\",\n  \"features\": {\n    \"query\": \"Summarize the highest priority risk and recommended next step.\",\n    \"audience\": \"ops\"\n  },\n  \"metrics\": {\n    \"acquisition\": 59.1,\n    \"activation\": 53.5,\n    \"retention\": 63.2,\n    \"revenue\": 108.7\n  }\n}", "hint": "Operator brief and recommended actions will appear here.", "span": "wide"}, {"label": "Workflow 03", "title": "Grounded Prompt", "description": "Ask a targeted question and inspect the support context behind the answer.", "endpoint": "/query", "input_mode": "text", "cta": "Run Prompt", "prefill": "What is the top priority recommendation for ChatDev Software Factory Sim?", "hint": "Grounded answer and context excerpts will appear here.", "span": "normal"}], "sample_features": {"query": "Summarize the highest priority risk and recommended next step.", "audience": "ops"}, "sample_metrics": {"acquisition": 59.1, "activation": 53.5, "retention": 63.2, "revenue": 108.7}, "knowledge_base": ["ChatDev Software Factory Sim is positioned as a Software Agents starter that emphasizes fast iteration, clear documentation, and production-friendly interfaces.", "The primary value proposition is: Turn collaborative coding agents into a simulation dashboard with role traces, handoffs, and engineering review checkpoints.", "Recommended operating model: ship a small API, add observability, validate outputs with stakeholder review, and monitor the top business KPI every week.", "Typical stakeholders include analytics, operations, product, and leadership teams working on chatdev, agents, software-engineering, llm.", "Source paper: ChatDev: Communicative Agents for Software Development", "Official repo: https://github.com/OpenBMB/ChatDev", "Production differentiation focus: Wrap the upstream software agents capability in a reviewable operator workflow instead of a single demo script.; Surface latency, quality, and execution traces so the system feels deployment-ready rather than experimental.; Design a distinct UI and reporting layer that makes the project portfolio-friendly and easier to explain."], "dashboard_metrics": [{"label": "Resolution Rate", "value": "72%", "delta": "+5.8%"}, {"label": "Answer Quality", "value": "87%", "delta": "+2.2%"}, {"label": "Ops Time Saved", "value": "12h", "delta": "+3h"}]}</script>
+          <script src="./app.js"></script>
+        </body>
+        </html>

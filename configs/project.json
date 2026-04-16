@@ -1,0 +1,114 @@
+{
+  "slug": "chatdev-software-factory-sim",
+  "title": "ChatDev Software Factory Sim",
+  "project_type": "llm",
+  "domain": "Software Agents",
+  "summary": "Turn collaborative coding agents into a simulation dashboard with role traces, handoffs, and engineering review checkpoints.",
+  "tags": [
+    "chatdev",
+    "agents",
+    "software-engineering",
+    "llm"
+  ],
+  "accent": "#c86a2c",
+  "secondary_accent": "#a92c9e",
+  "dashboard_metrics": [
+    {
+      "label": "Resolution Rate",
+      "value": "72%",
+      "delta": "+5.8%"
+    },
+    {
+      "label": "Answer Quality",
+      "value": "87%",
+      "delta": "+2.2%"
+    },
+    {
+      "label": "Ops Time Saved",
+      "value": "12h",
+      "delta": "+3h"
+    }
+  ],
+  "sample_features": {
+    "query": "Summarize the highest priority risk and recommended next step.",
+    "audience": "ops"
+  },
+  "sample_metrics": {
+    "acquisition": 59.1,
+    "activation": 53.5,
+    "retention": 63.2,
+    "revenue": 108.7
+  },
+  "knowledge_base": [
+    "ChatDev Software Factory Sim is positioned as a Software Agents starter that emphasizes fast iteration, clear documentation, and production-friendly interfaces.",
+    "The primary value proposition is: Turn collaborative coding agents into a simulation dashboard with role traces, handoffs, and engineering review checkpoints.",
+    "Recommended operating model: ship a small API, add observability, validate outputs with stakeholder review, and monitor the top business KPI every week.",
+    "Typical stakeholders include analytics, operations, product, and leadership teams working on chatdev, agents, software-engineering, llm.",
+    "Source paper: ChatDev: Communicative Agents for Software Development",
+    "Official repo: https://github.com/OpenBMB/ChatDev",
+    "Production differentiation focus: Wrap the upstream software agents capability in a reviewable operator workflow instead of a single demo script.; Surface latency, quality, and execution traces so the system feels deployment-ready rather than experimental.; Design a distinct UI and reporting layer that makes the project portfolio-friendly and easier to explain."
+  ],
+  "research_key": "chatdev-software-factory-sim",
+  "research_score": 9.73,
+  "paper_title": "ChatDev: Communicative Agents for Software Development",
+  "paper_url": "https://arxiv.org/abs/2307.07924",
+  "repo_url": "https://github.com/OpenBMB/ChatDev",
+  "repo_org": "OpenBMB",
+  "why_high_score": [
+    "Official or primary upstream repo with 32722 GitHub stars.",
+    "Active maintenance signal with recent push at 2026-04-07T05:37:11Z.",
+    "ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration"
+  ],
+  "differentiation_hooks": [
+    "Wrap the upstream software agents capability in a reviewable operator workflow instead of a single demo script.",
+    "Surface latency, quality, and execution traces so the system feels deployment-ready rather than experimental.",
+    "Design a distinct UI and reporting layer that makes the project portfolio-friendly and easier to explain."
+  ],
+  "app_archetype": "copilot",
+  "ui_profile": {
+    "layout": "horizon",
+    "surface": "paper",
+    "font_stack": "\"Plus Jakarta Sans\", \"Segoe UI\", sans-serif",
+    "radius": 24,
+    "shadow": 50,
+    "eyebrow_style": "solid",
+    "module_columns": 2,
+    "hero_align": "left",
+    "headline_mode": "compact"
+  },
+  "app_modules": [
+    {
+      "label": "Workflow 01",
+      "title": "Routing Simulator",
+      "description": "Preview how a request gets prioritized or routed through the workflow.",
+      "endpoint": "/score",
+      "input_mode": "json",
+      "cta": "Simulate Route",
+      "prefill": "{\n  \"features\": {\n    \"query\": \"Summarize the highest priority risk and recommended next step.\",\n    \"audience\": \"ops\"\n  }\n}",
+      "hint": "Routing score and top signals will appear here.",
+      "span": "normal"
+    },
+    {
+      "label": "Workflow 02",
+      "title": "Operator Brief",
+      "description": "Generate a concise recommended action set for the current workflow state.",
+      "endpoint": "/recommend",
+      "input_mode": "json",
+      "cta": "Generate Brief",
+      "prefill": "{\n  \"prompt\": \"Recommend the next best action for ChatDev Software Factory Sim.\",\n  \"features\": {\n    \"query\": \"Summarize the highest priority risk and recommended next step.\",\n    \"audience\": \"ops\"\n  },\n  \"metrics\": {\n    \"acquisition\": 59.1,\n    \"activation\": 53.5,\n    \"retention\": 63.2,\n    \"revenue\": 108.7\n  }\n}",
+      "hint": "Operator brief and recommended actions will appear here.",
+      "span": "wide"
+    },
+    {
+      "label": "Workflow 03",
+      "title": "Grounded Prompt",
+      "description": "Ask a targeted question and inspect the support context behind the answer.",
+      "endpoint": "/query",
+      "input_mode": "text",
+      "cta": "Run Prompt",
+      "prefill": "What is the top priority recommendation for ChatDev Software Factory Sim?",
+      "hint": "Grounded answer and context excerpts will appear here.",
+      "span": "normal"
+    }
+  ]
+}

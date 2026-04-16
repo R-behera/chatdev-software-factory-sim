@@ -1,0 +1,15 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chatdev-software-factory-sim"
+version = "0.1.0"
+description = "Turn collaborative coding agents into a simulation dashboard with role traces, handoffs, and engineering review checkpoints."
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
